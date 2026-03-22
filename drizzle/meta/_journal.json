@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761662430550,
+      "tag": "0000_cold_dagger",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761662495677,
+      "tag": "0001_sad_randall_flagg",
+      "breakpoints": true
+    }
+  ]
+}
